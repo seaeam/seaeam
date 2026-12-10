@@ -20,7 +20,7 @@
 ### 📊 WakaTime
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-404%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-406%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -39,21 +39,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                482 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
-🌆 Daytime                1852 commits        ████████████░░░░░░░░░░░░░   46.96 % 
-🌃 Evening                1194 commits        ████████░░░░░░░░░░░░░░░░░   30.27 % 
-🌙 Night                  416 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+🌞 Morning                475 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+🌆 Daytime                1845 commits        ████████████░░░░░░░░░░░░░   47.09 % 
+🌃 Evening                1184 commits        ████████░░░░░░░░░░░░░░░░░   30.22 % 
+🌙 Night                  414 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   540 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
-Tuesday                  454 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
-Wednesday                483 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-Thursday                 481 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Friday                   679 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
-Saturday                 662 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
-Sunday                   645 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
+Monday                   537 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+Tuesday                  451 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
+Wednesday                481 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
+Thursday                 476 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+Friday                   675 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+Saturday                 661 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Sunday                   637 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
 ```
 
 
@@ -63,50 +63,50 @@ Sunday                   645 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               18 hrs 21 mins      ████████░░░░░░░░░░░░░░░░░   30.54 % 
-TypeScript               16 hrs 3 mins       ███████░░░░░░░░░░░░░░░░░░   26.69 % 
-Other                    11 hrs 51 mins      █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
-Markdown                 6 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-Vue                      3 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+JavaScript               18 hrs 10 mins      ████████░░░░░░░░░░░░░░░░░   33.83 % 
+Other                    12 hrs              ██████░░░░░░░░░░░░░░░░░░░   22.35 % 
+TypeScript               11 hrs 23 mins      █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+Markdown                 5 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+Vue                      3 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
 
 🔥 Editors: 
-Codex Vscode             38 hrs 11 mins      ████████████████░░░░░░░░░   63.50 % 
-VS Code                  18 hrs 44 mins      ████████░░░░░░░░░░░░░░░░░   31.16 % 
-Claude Code              3 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Codex Vscode             34 hrs 30 mins      ████████████████░░░░░░░░░   64.24 % 
+VS Code                  16 hrs              ███████░░░░░░░░░░░░░░░░░░   29.79 % 
+Claude Code              3 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
 
 🐱‍💻 Projects: 
-me                       47 hrs 26 mins      ████████████████████░░░░░   78.91 % 
-frontend                 10 hrs 40 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
-resume                   1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
-学术                       11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+me                       45 hrs 56 mins      █████████████████████░░░░   85.50 % 
+frontend                 6 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
+中期                       1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+resume                   6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 💻 Operating System: 
-Mac                      60 hrs 7 mins       █████████████████████████   100.00 % 
+Mac                      53 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 hrs 9 mins (98.39%)
+⏱ AI Coding Time: 52 hrs 52 mins (98.42%)
 
-✍️ 5,990 lines written by AI, 29 lines written by hand (99.52% AI-written)
+✍️ 5,144 lines written by AI, 26 lines written by hand (99.5% AI-written)
 
-🔤 44,090,388 Input Tokens, 7,348,635 Output Tokens
+🔤 40,731,534 Input Tokens, 6,632,649 Output Tokens
 
-💵 $1717.35 Estimated AI Cost This Week
+💵 $1516.28 Estimated AI Cost This Week
 
-🧠 62 AI Sessions, 246 AI Prompts
+🧠 55 AI Sessions, 216 AI Prompts
 
-GPT                      5,885 lines         ████████████████████████░   94.75 % 
-Fable                    326 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      4,998 lines         ███████████████████████░░   93.88 % 
+Fable                    326 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.52% of written lines came from AI
-📄 Detailed Prompter — average 1,180 characters per prompt
+🤖 AI-Driven — 99.5% of written lines came from AI
+📄 Detailed Prompter — average 1,137 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.74% of changed lines were hand-edited
+🚀 High AI Trust — 0.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -122,7 +122,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 10:12:18 UTC
+ Last Updated on 10/12/2026 13:32:52 UTC
 <!--END_SECTION:waka-->
 </td></tr>
 
