@@ -21,4 +21,6 @@ jobs:
           SHOW_SHORT_INFO : true
           SHOW_PROJECTS : true
           SHOW_TOTAL_CODE_TIME : false
+          SHOW_AI_CODING: "False"
+          SHOW_AI_CODE_TIME: "False"
           SHOW_COMMIT : true

@@ -20,8 +20,6 @@
 ### 📊 WakaTime
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-412%20hrs%2043%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -83,30 +81,6 @@ resume                   6 mins              ░░░░░░░░░░░�
 
 💻 Operating System: 
 Mac                      34 hrs 43 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 34 hrs 7 mins (98.28%)
-
-✍️ 2,567 lines written by AI, 24 lines written by hand (99.07% AI-written)
-
-🔤 17,123,030 Input Tokens, 3,712,769 Output Tokens
-
-💵 $886.69 Estimated AI Cost This Week
-
-🧠 46 AI Sessions, 142 AI Prompts
-
-GPT                      2,612 lines         █████████████████████████   100.00 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.07% of written lines came from AI
-📄 Detailed Prompter — average 594 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
