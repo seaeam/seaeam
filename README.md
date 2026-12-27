@@ -20,7 +20,7 @@
 ### 📊 WakaTime
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -61,25 +61,25 @@ Sunday                   1235 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               10 hrs 26 mins      ████████░░░░░░░░░░░░░░░░░   33.62 % 
-Other                    9 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   29.36 % 
-Markdown                 6 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   19.87 % 
-JavaScript               1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
-Vue                      53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+TypeScript               12 hrs 38 mins      █████████░░░░░░░░░░░░░░░░   37.02 % 
+Other                    8 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
+Markdown                 8 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
+JavaScript               1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+Vue                      53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
 
 🔥 Editors: 
-Codex Vscode             16 hrs 50 mins      ██████████████░░░░░░░░░░░   54.21 % 
-VS Code                  14 hrs 13 mins      ███████████░░░░░░░░░░░░░░   45.77 % 
-Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+VS Code                  18 hrs 55 mins      ██████████████░░░░░░░░░░░   55.40 % 
+Codex Vscode             15 hrs 1 min        ███████████░░░░░░░░░░░░░░   44.00 % 
+Antigravity              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 🐱‍💻 Projects: 
-resume                   21 hrs 55 mins      ██████████████████░░░░░░░   70.56 % 
-frontend                 5 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   18.84 % 
-me                       3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-学术                       11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+resume                   26 hrs 41 mins      ████████████████████░░░░░   78.10 % 
+frontend                 5 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
+me                       1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
+学术                       5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 💻 Operating System: 
-Mac                      31 hrs 3 mins       █████████████████████████   100.00 % 
+Mac                      34 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -95,7 +95,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 05:00:13 UTC
+ Last Updated on 27/12/2026 04:48:47 UTC
 <!--END_SECTION:waka-->
 </td></tr>
 
