@@ -20,38 +20,38 @@
 ### 📊 WakaTime
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 814.5 kB Used in GitHub's Storage 
+> 📦 1.1 MB Used in GitHub's Storage 
  > 
-> 🏆 1,009 Contributions in the Year 2026
+> 🏆 1,018 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 19 Public Repositories 
+> 📜 20 Public Repositories 
  > 
 > 🔑 7 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                623 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
-🌆 Daytime                3179 commits        ███████████░░░░░░░░░░░░░░   44.54 % 
-🌃 Evening                2192 commits        ████████░░░░░░░░░░░░░░░░░   30.71 % 
-🌙 Night                  1143 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+🌞 Morning                662 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+🌆 Daytime                3469 commits        ███████████░░░░░░░░░░░░░░   44.32 % 
+🌃 Evening                2403 commits        ████████░░░░░░░░░░░░░░░░░   30.70 % 
+🌙 Night                  1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.52 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   833 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Tuesday                  703 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
-Wednesday                951 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
-Thursday                 1007 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Friday                   1365 commits        █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
-Saturday                 1043 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
-Sunday                   1235 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+Monday                   894 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
+Tuesday                  760 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Wednesday                1046 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
+Thursday                 1136 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+Friday                   1519 commits        █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
+Saturday                 1119 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+Sunday                   1353 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
 ```
 
 
@@ -61,41 +61,40 @@ Sunday                   1235 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               12 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   36.93 % 
-Other                    8 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
-Markdown                 8 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   24.50 % 
-JavaScript               1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-SQL                      43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+TypeScript               11 hrs 59 mins      ████████░░░░░░░░░░░░░░░░░   33.40 % 
+Markdown                 9 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   25.95 % 
+Other                    8 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
+JavaScript               1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+Swift                    1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 
 🔥 Editors: 
-VS Code                  18 hrs 51 mins      ██████████████░░░░░░░░░░░   57.55 % 
-Codex Vscode             13 hrs 42 mins      ██████████░░░░░░░░░░░░░░░   41.83 % 
-Antigravity              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+VS Code                  22 hrs 56 mins      ████████████████░░░░░░░░░   63.90 % 
+Codex Vscode             12 hrs 45 mins      █████████░░░░░░░░░░░░░░░░   35.52 % 
+Antigravity              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 
 🐱‍💻 Projects: 
-resume                   26 hrs 41 mins      ████████████████████░░░░░   81.42 % 
-frontend                 5 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
-me                       8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
-学术                       5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+resume                   24 hrs 20 mins      █████████████████░░░░░░░░   67.80 % 
+frontend                 7 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
+CatCursor                4 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
 
 💻 Operating System: 
-Mac                      32 hrs 46 mins      █████████████████████████   100.00 % 
+Mac                      35 hrs 54 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               6 repos             ████████░░░░░░░░░░░░░░░░░   31.58 % 
-Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-JavaScript               4 repos             █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-TeX                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+TypeScript               6 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
+Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+TeX                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
 ```
 
 
 
 
- Last Updated on 28/12/2026 05:15:07 UTC
+ Last Updated on 29/12/2026 06:21:33 UTC
 <!--END_SECTION:waka-->
 </td></tr>
 
